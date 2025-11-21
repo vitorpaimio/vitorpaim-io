@@ -56,7 +56,7 @@ const Footer: React.FC = () => {
             </div>
             <div className="col-span-2">
                <h4 className="font-mono text-gray-500 text-sm mb-4">Email</h4>
-               <a href="mailto:hello@vitorpaim.io" className="text-2xl text-white font-sans hover:text-electricBlue transition-colors">
+               <a href="mailto:contato@vitorpaim.io" className="text-2xl text-white font-sans hover:text-electricBlue transition-colors">
                  hello@vitorpaim.io
                </a>
             </div>

@@ -51,8 +51,8 @@ const Hero: React.FC = () => {
             variants={item}
             className="text-6xl md:text-9xl font-bold font-sans leading-[0.9] tracking-tighter mb-8 text-transparent bg-clip-text bg-gradient-to-br from-white via-white to-gray-500"
           >
-            CONTROLE TOTAL. <br />
-            <span className="italic font-serif font-light text-white opacity-80">LUCRO</span> PREVISÍVEL.
+            MENOS ROTINA. <br />
+            <span className="italic font-serif font-light text-white opacity-80">MAIS</span> CRIATIVIDADE.
           </motion.h1>
 
           <motion.p 
@@ -66,7 +66,7 @@ const Hero: React.FC = () => {
             <a href="#contact" className="group relative px-8 py-4 bg-white text-black font-mono font-bold overflow-hidden rounded-lg hover:scale-105 transition-transform duration-300 text-center flex justify-center">
               <div className="absolute inset-0 bg-gradient-to-r from-electricBlue to-cyberPurple opacity-0 group-hover:opacity-20 transition-opacity duration-300" />
               <span className="flex items-center gap-3">
-                Otimizar Meu Negócio <ArrowRight className="w-5 h-5" />
+                Automatizar Meu Negócio <ArrowRight className="w-5 h-5" />
               </span>
             </a>
             
