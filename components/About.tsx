@@ -18,7 +18,15 @@ const About: React.FC = () => {
               <img
                 src="/profile.webp"
                 alt="Vitor Paim - Desenvolvedor Especialista em Automação e IA"
-                className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500"
+                className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500 select-none"
+                draggable="false"
+                loading="eager"
+                decoding="async"
+                fetchpriority="high"
+                width="500"
+                height="500"
+                onDragStart={(e) => e.preventDefault()}
+                onContextMenu={(e) => e.preventDefault()}
               />
             </div>
             {/* Decoration */}

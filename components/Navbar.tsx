@@ -33,14 +33,14 @@ const Navbar: React.FC = () => {
           : "bg-transparent border-transparent py-8"
       )}
     >
-      <div className="max-w-7xl mx-auto px-6 flex items-center justify-between">
-        <div className="flex items-center gap-2 cursor-pointer group">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 flex items-center justify-between">
+        <a href="#" className="flex items-center gap-2 cursor-pointer group">
           <div className="relative">
-            <Terminal className="w-8 h-8 text-white group-hover:text-electricBlue transition-colors duration-300" />
+            <Terminal className="w-7 h-7 md:w-8 md:h-8 text-white group-hover:text-electricBlue transition-colors duration-300" />
             <div className="absolute inset-0 bg-electricBlue/40 blur-lg rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
           </div>
-          <span className="font-mono font-bold text-xl tracking-tighter">VITOR.PAIM</span>
-        </div>
+          <span className="font-mono font-bold text-lg md:text-xl tracking-tighter">VITOR.PAIM</span>
+        </a>
 
         {/* Desktop Nav */}
         <div className="hidden md:flex items-center gap-8">
@@ -59,9 +59,13 @@ const Navbar: React.FC = () => {
           </a>
         </div>
 
-        {/* Mobile Toggle */}
-        <button className="md:hidden text-white" onClick={() => setIsOpen(!isOpen)}>
-          {isOpen ? <X /> : <Menu />}
+        {/* Mobile Toggle - Minimum 44px touch target */}
+        <button
+          className="md:hidden text-white p-2 -mr-2 touch-manipulation min-h-[44px] min-w-[44px] flex items-center justify-center"
+          onClick={() => setIsOpen(!isOpen)}
+          aria-label={isOpen ? "Fechar menu" : "Abrir menu"}
+        >
+          {isOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
         </button>
       </div>
 
@@ -73,18 +77,22 @@ const Navbar: React.FC = () => {
           exit={{ opacity: 0, height: 0 }}
           className="md:hidden bg-obsidian/95 backdrop-blur-xl border-b border-white/10"
         >
-          <div className="px-6 py-8 flex flex-col gap-6">
+          <div className="px-4 sm:px-6 py-6 flex flex-col gap-4">
             {navLinks.map((link) => (
               <a
                 key={link.name}
                 href={link.href}
-                className="text-lg font-mono text-gray-300 hover:text-white"
+                className="text-base font-mono text-gray-300 hover:text-white py-2 touch-manipulation min-h-[44px] flex items-center"
                 onClick={() => setIsOpen(false)}
               >
                 {link.name}
               </a>
             ))}
-             <a href="#contact" className="text-center w-full py-3 bg-electricBlue/20 border border-electricBlue/50 text-electricBlue font-mono rounded mt-4">
+            <a
+              href="#contact"
+              className="text-center w-full py-3 bg-electricBlue/20 border border-electricBlue/50 text-electricBlue font-mono rounded mt-2 touch-manipulation min-h-[44px] flex items-center justify-center"
+              onClick={() => setIsOpen(false)}
+            >
               Iniciar Projeto
             </a>
           </div>

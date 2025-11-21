@@ -1,0 +1,9 @@
+# robots.txt para vitorpaim.io
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://vitorpaim.io/sitemap.xml
+
+# Crawl-delay
+Crawl-delay: 10

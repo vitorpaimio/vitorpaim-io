@@ -28,7 +28,7 @@ const ServiceCard: React.FC<ServiceCardProps> = ({ title, description, tags, ico
       <div className="absolute top-0 right-0 p-6 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
         <ArrowUpRight className="text-electricBlue" />
       </div>
-      
+
       <div className="relative z-10 h-full flex flex-col justify-between">
         <div className="mb-8">
           <div className="w-12 h-12 rounded-xl bg-white/5 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-500 border border-white/10 group-hover:border-electricBlue/50">
@@ -55,33 +55,33 @@ const ServiceCard: React.FC<ServiceCardProps> = ({ title, description, tags, ico
 
 const Services: React.FC = () => {
   return (
-    <section id="services" className="py-32 relative">
-      <div className="max-w-7xl mx-auto px-6">
-        <div className="mb-20">
-          <motion.span 
+    <section id="services" className="py-20 md:py-32 relative">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6">
+        <div className="mb-12 md:mb-20">
+          <motion.span
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}
-            className="text-electricBlue font-mono text-sm tracking-wider uppercase mb-4 block"
+            className="text-electricBlue font-mono text-xs md:text-sm tracking-wider uppercase mb-3 md:mb-4 block"
           >
             02 // O Que Eu Entrego
           </motion.span>
-          <motion.h2 
+          <motion.h2
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
-            className="text-5xl md:text-7xl font-bold font-sans tracking-tight"
+            className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold font-sans tracking-tight"
           >
-            Não vendo horas. <br/>
+            Não vendo horas. <br />
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-white to-gray-500">
               Vendo Eficiência.
             </span>
           </motion.h2>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-4 auto-rows-[minmax(300px,auto)]">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-3 md:gap-4 auto-rows-[minmax(280px,auto)] md:auto-rows-[minmax(300px,auto)]">
           {/* Bento Grid Layout */}
-          
+
           {/* 1. Automação - Large Box (2x2) */}
-          <ServiceCard 
+          <ServiceCard
             title="Automação & Workflow"
             description="Orquestração de processos usando n8n. Conecte seu CRM, WhatsApp e Financeiro para eliminar erro humano e parar de perder tempo."
             tags={['n8n', 'Webhooks', 'API Integration']}
@@ -91,7 +91,7 @@ const Services: React.FC = () => {
           />
 
           {/* 2. Web Dev High Performance (1x1) */}
-          <ServiceCard 
+          <ServiceCard
             title="High-Performance Web"
             description="Landing pages e dashboards em Next.js focados em vendas e estabilidade. Nada de sites lentos que perdem clientes."
             tags={['Next.js 14', 'React', 'Tailwind']}
@@ -101,7 +101,7 @@ const Services: React.FC = () => {
           />
 
           {/* 3. Agentes de IA (1x1) */}
-          <ServiceCard 
+          <ServiceCard
             title="Agentes de Atendimento"
             description="Bots inteligentes treinados na sua empresa para qualificar leads e responder clientes 24/7, sem reclamar."
             tags={['OpenAI', 'RAG', 'Vector DBs']}
@@ -111,7 +111,7 @@ const Services: React.FC = () => {
           />
 
           {/* 4. Integrações (3x1 - Full Width) */}
-          <ServiceCard 
+          <ServiceCard
             title="APIs Customizadas"
             description="Quando o 'nativo' não resolve. Conectores robustos para unir ferramentas isoladas e centralizar seus dados."
             tags={['Node.js', 'REST', 'GraphQL']}

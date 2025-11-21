@@ -33,7 +33,12 @@ const ClientsMarquee: React.FC = () => {
               <img
                 src={logo.src}
                 alt={logo.alt}
-                className="h-10 md:h-16 w-auto object-contain"
+                className="h-10 md:h-16 w-auto object-contain select-none pointer-events-none"
+                draggable="false"
+                loading="lazy"
+                decoding="async"
+                onDragStart={(e) => e.preventDefault()}
+                onContextMenu={(e) => e.preventDefault()}
                 onError={(e) => {
                   // Fallback styling if image is missing
                   e.currentTarget.style.display = 'none';
