@@ -5,8 +5,8 @@ const ClientsMarquee: React.FC = () => {
     { src: '/clients/logo1.webp', alt: 'Cliente 1' },
     { src: '/clients/logo2.webp', alt: 'Cliente 2' },
     { src: '/clients/logo3.webp', alt: 'Cliente 3' },
-    { src: '/clients/logo4.svg', alt: 'Cliente 4' },
-    { src: '/clients/logo5.svg', alt: 'Cliente 5' },
+    { src: '/clients/logo4.webp', alt: 'Cliente 4' },
+    { src: '/clients/logo5.webp', alt: 'Cliente 5' },
   ];
 
   // Duplicate the array to ensure seamless infinite scrolling
@@ -15,9 +15,9 @@ const ClientsMarquee: React.FC = () => {
   return (
     <section className="py-12 border-y border-white/5 bg-black/30 backdrop-blur-sm relative z-20 overflow-hidden">
       <p className="text-center text-xs font-mono text-gray-600 uppercase tracking-widest mb-8">
-        Empresas que confiam
+        Cases
       </p>
-      
+
       <div className="relative flex overflow-x-hidden group">
         {/* Gradient Masks for smooth fade in/out at edges */}
         <div className="absolute left-0 top-0 bottom-0 w-20 bg-gradient-to-r from-obsidian to-transparent z-10" />
@@ -25,15 +25,15 @@ const ClientsMarquee: React.FC = () => {
 
         <div className="animate-marquee whitespace-nowrap flex items-center gap-16 pl-16">
           {repeatedLogos.map((logo, index) => (
-            <div 
-              key={index} 
+            <div
+              key={index}
               className="flex-shrink-0 opacity-40 hover:opacity-100 transition-opacity duration-300 grayscale hover:grayscale-0 cursor-pointer"
             >
               {/* Using img tag as requested to support user's specific paths */}
-              <img 
-                src={logo.src} 
-                alt={logo.alt} 
-                className="h-8 md:h-10 w-auto object-contain"
+              <img
+                src={logo.src}
+                alt={logo.alt}
+                className="h-10 md:h-16 w-auto object-contain"
                 onError={(e) => {
                   // Fallback styling if image is missing
                   e.currentTarget.style.display = 'none';
