@@ -1,6 +1,8 @@
 import React from 'react';
 import { motion, Variants } from 'framer-motion';
-import { ArrowRight } from 'lucide-react';
+import { ArrowRight, ArrowDown } from 'lucide-react';
+
+import { WHATSAPP_URL } from '../utils';
 
 const Hero: React.FC = () => {
   const container: Variants = {
@@ -63,7 +65,7 @@ const Hero: React.FC = () => {
           </motion.p>
 
           <motion.div variants={item} className="flex flex-col sm:flex-row gap-4 md:gap-6">
-            <a href="#contact" className="group relative px-6 md:px-8 py-3 md:py-4 bg-white text-black font-mono font-bold overflow-hidden rounded-lg hover:scale-105 transition-transform duration-300 text-center flex justify-center touch-manipulation">
+            <a href={WHATSAPP_URL} target="_blank" rel="noreferrer" className="group relative px-6 md:px-8 py-3 md:py-4 bg-white text-black font-mono font-bold overflow-hidden rounded-lg hover:scale-105 transition-transform duration-300 text-center flex justify-center touch-manipulation">
               <div className="absolute inset-0 bg-gradient-to-r from-electricBlue to-cyberPurple opacity-0 group-hover:opacity-20 transition-opacity duration-300" />
               <span className="flex items-center gap-2 md:gap-3 text-sm md:text-base">
                 Automatizar Meu Negócio <ArrowRight className="w-4 h-4 md:w-5 md:h-5" />
@@ -82,10 +84,9 @@ const Hero: React.FC = () => {
         initial={{ opacity: 0 }}
         animate={{ opacity: 1, y: [0, 10, 0] }}
         transition={{ delay: 2, duration: 2, repeat: Infinity }}
-        className="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 opacity-50"
+        className="absolute bottom-10 left-1/2 -translate-x-1/2 opacity-50"
       >
-        <span className="text-[10px] font-mono uppercase tracking-widest">Scroll</span>
-        <div className="w-[1px] h-12 bg-gradient-to-b from-white to-transparent" />
+        <ArrowDown className="w-6 h-6 text-white" />
       </motion.div>
     </section>
   );

@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Linkedin, Terminal } from 'lucide-react';
+import { Linkedin } from 'lucide-react';
 
 const About: React.FC = () => {
   return (

@@ -1,21 +1,22 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Github, Linkedin, Mail } from 'lucide-react';
+import { Github, Linkedin, Mail, Youtube } from 'lucide-react';
+import { WHATSAPP_URL } from '../utils';
 
 const Footer: React.FC = () => {
   return (
     <footer id="contact" className="relative bg-black pt-32 pb-10 overflow-hidden">
       {/* Marquee */}
       <div className="absolute top-0 left-0 w-full overflow-hidden py-8 bg-electricBlue/5 border-y border-white/5">
-        <motion.div 
+        <motion.div
           className="flex whitespace-nowrap gap-10"
           animate={{ x: ["0%", "-50%"] }}
           transition={{ repeat: Infinity, duration: 20, ease: "linear" }}
         >
           {[...Array(4)].map((_, i) => (
-             <span key={i} className="text-4xl md:text-6xl font-bold font-sans text-white/10 uppercase tracking-tighter">
-               Automação Inteligente • Lucro Real • AI Agents • Vitor Paim • 
-             </span>
+            <span key={i} className="text-4xl md:text-6xl font-bold font-sans text-white/10 uppercase tracking-tighter">
+              Automação Inteligente • Lucro Real • AI Agents • Vitor Paim •
+            </span>
           ))}
         </motion.div>
       </div>
@@ -29,7 +30,7 @@ const Footer: React.FC = () => {
             <p className="text-gray-400 max-w-md font-mono text-sm mb-8">
               Pronto para sair do operacional e focar no que coloca dinheiro no bolso? Agende uma consultoria para desenharmos sua nova infraestrutura.
             </p>
-            <a href="mailto:hello@vitorpaim.io" className="inline-block px-8 py-4 bg-white text-black font-bold font-mono rounded hover:bg-gray-200 transition-colors">
+            <a href={WHATSAPP_URL} target="_blank" rel="noreferrer" className="inline-block px-8 py-4 bg-white text-black font-bold font-mono rounded hover:bg-gray-200 transition-colors">
               Agendar Consultoria
             </a>
           </div>
@@ -52,13 +53,16 @@ const Footer: React.FC = () => {
                 <a href="https://www.linkedin.com/in/vitorpaimio/" target="_blank" rel="noreferrer" className="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center text-white hover:bg-white hover:text-black transition-all">
                   <Linkedin size={18} />
                 </a>
+                <a href="https://www.youtube.com/@vitorpaim-io" target="_blank" rel="noreferrer" className="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center text-white hover:bg-white hover:text-black transition-all">
+                  <Youtube size={18} />
+                </a>
               </div>
             </div>
             <div className="col-span-2">
-               <h4 className="font-mono text-gray-500 text-sm mb-4">Email</h4>
-               <a href="mailto:contato@vitorpaim.io" className="text-2xl text-white font-sans hover:text-electricBlue transition-colors">
-                 hello@vitorpaim.io
-               </a>
+              <h4 className="font-mono text-gray-500 text-sm mb-4">Email</h4>
+              <a href="mailto:contato@vitorpaim.io" className="text-2xl text-white font-sans hover:text-electricBlue transition-colors">
+                hello@vitorpaim.io
+              </a>
             </div>
           </div>
         </div>

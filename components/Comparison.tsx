@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { CheckCircle2, XCircle } from 'lucide-react';
-import { cn } from '../utils';
+
 
 const Comparison: React.FC = () => {
   return (
@@ -15,7 +15,7 @@ const Comparison: React.FC = () => {
 
         <div className="grid md:grid-cols-2 gap-12">
           {/* Old Way */}
-          <motion.div 
+          <motion.div
             initial={{ opacity: 0, x: -50 }}
             whileInView={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.6 }}
@@ -46,14 +46,14 @@ const Comparison: React.FC = () => {
           </motion.div>
 
           {/* AI Way */}
-          <motion.div 
+          <motion.div
             initial={{ opacity: 0, x: 50 }}
             whileInView={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.6 }}
             className="p-10 rounded-3xl bg-gradient-to-b from-white/[0.05] to-transparent border border-cyberPurple/30 relative overflow-hidden group"
           >
             <div className="absolute inset-0 bg-cyberPurple/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none" />
-            
+
             <h3 className="text-2xl font-bold mb-8 flex items-center gap-3 text-white">
               <CheckCircle2 className="text-acidGreen" />
               Operação Automatizada

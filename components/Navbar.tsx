@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { Menu, X, Terminal } from 'lucide-react';
-import { cn } from '../utils';
+import { cn, WHATSAPP_URL } from '../utils';
 
 const Navbar: React.FC = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -54,7 +54,7 @@ const Navbar: React.FC = () => {
               <span className="absolute bottom-0 left-0 w-0 h-[1px] bg-electricBlue group-hover:w-full transition-all duration-300" />
             </a>
           ))}
-          <a href="#contact" className="px-6 py-2 bg-white/5 border border-white/10 rounded-full text-sm font-mono hover:bg-white hover:text-black transition-all duration-300 hover:shadow-[0_0_20px_rgba(99,102,241,0.3)]">
+          <a href={WHATSAPP_URL} target="_blank" rel="noreferrer" className="px-6 py-2 bg-white/5 border border-white/10 rounded-full text-sm font-mono hover:bg-white hover:text-black transition-all duration-300 hover:shadow-[0_0_20px_rgba(99,102,241,0.3)]">
             Agendar_Call()
           </a>
         </div>
@@ -89,7 +89,9 @@ const Navbar: React.FC = () => {
               </a>
             ))}
             <a
-              href="#contact"
+              href={WHATSAPP_URL}
+              target="_blank"
+              rel="noreferrer"
               className="text-center w-full py-3 bg-electricBlue/20 border border-electricBlue/50 text-electricBlue font-mono rounded mt-2 touch-manipulation min-h-[44px] flex items-center justify-center"
               onClick={() => setIsOpen(false)}
             >
