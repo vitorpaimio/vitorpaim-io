@@ -1,0 +1,30 @@
+[
+  {
+    "id": "instagram",
+    "platform": "Instagram",
+    "url": "https://www.instagram.com/vitorpaimio/",
+    "icon": "instagram",
+    "label": "Siga Vitor Paim no Instagram para dicas de automação"
+  },
+  {
+    "id": "linkedin",
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/in/vitorpaimio/",
+    "icon": "linkedin",
+    "label": "Conecte com Vitor Paim no LinkedIn"
+  },
+  {
+    "id": "github",
+    "platform": "GitHub",
+    "url": "https://github.com/vitorpaimio",
+    "icon": "github",
+    "label": "Veja os projetos open source de Vitor no GitHub"
+  },
+  {
+    "id": "youtube",
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/@vitorpaim-io",
+    "icon": "youtube",
+    "label": "Assista os tutoriais de automação de Vitor no YouTube"
+  }
+]
