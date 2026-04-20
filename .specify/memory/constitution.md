@@ -1,50 +1,47 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+# Constituição vitorpaim.io
 
-## Core Principles
+## Princípios Fundamentais
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Testes em Primeiro Lugar (Test-First)
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+Todos os desenvolvimentos devem seguir a abordagem Test-Driven Development (TDD). Testes devem ser escritos antes da implementação; o código deve passar nos testes escritos; refatoração acontece após aprovação dos testes. A cobertura de testes é obrigatória para novas funcionalidades e mudanças em código existente.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### II. Componentes Bem Definidos
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+Todo código deve ser estruturado em componentes independentes, reutilizáveis e autoexplicativos. Componentes devem ter responsabilidades claras e bem delimitadas. Interfaces devem ser explícitas, documentadas e livres de ambiguidade. Componentes devem ser testáveis isoladamente.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### III. TypeScript Rigoroso
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+TypeScript deve ser utilizado com configuração `strict: true` em todos os projetos. Nenhuma inferência de `any` é permitida sem justificativa documentada. Tipos devem ser precisos e refletir o contrato real do código. Migração progressiva de código legado deve seguir padrões de tipagem estritos.
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+### IV. Iteração Rápida
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+O desenvolvimento deve favorecer ciclos curtos de feedback. Commits frequentes e atômicos devem documentar progressão clara. Pull requests devem ser pequenos e focados para facilitar review. Feedback deve ser incorporado rapidamente; bloqueadores devem ser identificados e resolvidos em tempo real.
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+### V. APIs Claras e Integração
 
-## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
+Toda interface pública (HTTP endpoints, funções exportadas, eventos) deve ter contratos claramente definidos. Documentação de API deve ser legível por humanos e máquinas. Mudanças breaking devem ser evitadas; quando necessárias, devem seguir versionamento semântico. Integração com serviços externos (Gemini API, etc.) deve ser robusta e com tratamento explícito de falhas.
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+## Diretrizes de Desenvolvimento
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+### Qualidade de Código
+
+- Simplicidade é preferível a complexidade. Código deve ser claro e compreensível em primeira leitura.
+- Reutilização de código é encorajada; abstrações prematuras são evitadas.
+- Refatoração é contínua e incremental, nunca adiada.
+- Complexidade deve ser justificada e documentada.
+
+### Stack Tecnológico
+
+- Node.js como runtime JavaScript/TypeScript
+- TypeScript com strict mode para todo código novo
+- Testes com Jest ou framework similar (obrigatório)
+- Integração com APIs externas (Gemini API, etc.) com tratamento robusto de erros
+
+## Governança
+
+A constituição é a fonte de verdade para todas as decisões de desenvolvimento neste projeto. Todas as pull requests devem verificar conformidade com os princípios estabelecidos. Alterações à constituição requerem documentação clara da razão, impacto e plano de migração (se aplicável).
+
+Versioning segue semântica: MAJOR para mudanças incompatíveis, MINOR para novos princípios ou expansão material, PATCH para clarificações.
+
+**Versão**: 1.0.0 | **Ratificada**: 2026-04-20 | **Última Alteração**: 2026-04-20

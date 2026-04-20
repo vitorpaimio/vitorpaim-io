@@ -1,0 +1,52 @@
+[
+  {
+    "id": "automacao-n8n-crm",
+    "title": "Automação de CRM com N8N",
+    "description": "Orquestração completa de processos de vendas conectando CRM, WhatsApp Business e sistema financeiro via N8N. Eliminou entrada manual de dados e notificações perdidas, centralizando todo o pipeline de vendas em um único fluxo automatizado.",
+    "technologies": ["N8N", "API REST", "WhatsApp Business", "CRM"],
+    "result": "Reduziu 35 horas/semana de trabalho manual para menos de 2 horas (94% de automação)",
+    "imageUrl": null,
+    "repositoryUrl": null,
+    "year": 2024
+  },
+  {
+    "id": "agente-ia-atendimento",
+    "title": "Agente de Atendimento com IA",
+    "description": "Bot de atendimento inteligente treinado com base de conhecimento da empresa usando RAG (Retrieval-Augmented Generation). Qualifica leads, responde dúvidas e escalona para humanos apenas quando necessário, operando 24 horas por dia.",
+    "technologies": ["OpenAI", "RAG", "Python", "Vector DB"],
+    "result": "Atende 300+ leads/mês automaticamente com 87% de satisfação, 24h por dia",
+    "imageUrl": null,
+    "repositoryUrl": null,
+    "year": 2024
+  },
+  {
+    "id": "dashboard-performance",
+    "title": "Dashboard de Performance em Next.js",
+    "description": "Landing page e painel de resultados de alta performance para empresa de consultoria, construído com Next.js 14 e foco em conversão. Design responsivo mobile-first com métricas em tempo real integradas via API.",
+    "technologies": ["Next.js", "React", "TailwindCSS", "API REST"],
+    "result": "Taxa de conversão aumentou 62% em relação ao site anterior, carregamento em menos de 1.5s",
+    "imageUrl": null,
+    "repositoryUrl": null,
+    "year": 2023
+  },
+  {
+    "id": "integracao-api-fiscal",
+    "title": "Integração de API Fiscal",
+    "description": "Conector customizado entre sistema de gestão interno e plataforma fiscal do governo, automatizando emissão de notas fiscais e conciliação financeira. Eliminou processo manual propenso a erros que causava retrabalho diário.",
+    "technologies": ["Python", "API REST", "Node.js", "PostgreSQL"],
+    "result": "Zero erros de conciliação fiscal em 12 meses; economizou 20h/mês em retrabalho contábil",
+    "imageUrl": null,
+    "repositoryUrl": null,
+    "year": 2023
+  },
+  {
+    "id": "automacao-prospeccao",
+    "title": "Sistema de Prospecção Automatizada",
+    "description": "Pipeline de prospecção outbound totalmente automatizado integrando LinkedIn, enriquecimento de dados e envio personalizado de mensagens. Identificação de ICP, qualificação e primeiro contato sem intervenção humana.",
+    "technologies": ["Python", "N8N", "Make.com", "LinkedIn API"],
+    "result": "Gerou 150+ leads qualificados/mês com custo 80% menor que prospecção manual",
+    "imageUrl": null,
+    "repositoryUrl": null,
+    "year": 2024
+  }
+]

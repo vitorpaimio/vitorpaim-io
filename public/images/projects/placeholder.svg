@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" fill="none">
+  <rect width="800" height="450" fill="#111111"/>
+  <rect x="100" y="140" width="600" height="4" rx="2" fill="#333333"/>
+  <rect x="200" y="160" width="400" height="4" rx="2" fill="#333333"/>
+  <rect x="150" y="180" width="500" height="4" rx="2" fill="#333333"/>
+  <rect x="250" y="200" width="300" height="4" rx="2" fill="#222222"/>
+  <text x="400" y="250" font-family="monospace" font-size="14" fill="#555555" text-anchor="middle">imagem do projeto</text>
+</svg>

@@ -1,0 +1,102 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ==========================================
+   Design Tokens — Dark / Light Mode
+   Monochromatic: gray-50 → gray-950 only
+   ========================================== */
+
+@layer base {
+  :root {
+    /* Light mode tokens */
+    --background: theme('colors.white');
+    --foreground: theme('colors.gray.950');
+    --foreground-muted: theme('colors.gray.600');
+    --surface: theme('colors.gray.50');
+    --surface-raised: theme('colors.gray.100');
+    --border: theme('colors.gray.200');
+    --border-subtle: theme('colors.gray.100');
+    --skeleton: theme('colors.gray.200');
+  }
+
+  .dark {
+    /* Dark mode tokens */
+    --background: theme('colors.gray.950');
+    --foreground: theme('colors.gray.50');
+    --foreground-muted: theme('colors.gray.400');
+    --surface: theme('colors.gray.900');
+    --surface-raised: theme('colors.gray.800');
+    --border: theme('colors.gray.700');
+    --border-subtle: theme('colors.gray.800');
+    --skeleton: theme('colors.gray.800');
+  }
+
+  /* Base reset */
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-geist-sans), system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out;
+  }
+
+  /* Focus visible — WCAG 2.1 AA requirement */
+  :focus-visible {
+    outline: 2px solid var(--foreground);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  /* Typography base */
+  h1, h2, h3, h4, h5, h6 {
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+  }
+
+  p {
+    line-height: 1.7;
+  }
+
+  img, video {
+    max-width: 100%;
+    height: auto;
+  }
+}
+
+/* ==========================================
+   Utility classes
+   ========================================== */
+
+@layer utilities {
+  /* Smooth hover transitions — 200ms ease-in-out */
+  .transition-hover {
+    transition-property: color, background-color, border-color, opacity, transform, box-shadow;
+    transition-duration: 200ms;
+    transition-timing-function: ease-in-out;
+  }
+
+  /* Respect prefers-reduced-motion */
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
